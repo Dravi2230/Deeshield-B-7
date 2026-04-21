@@ -157,5 +157,6 @@ This project is for educational purposes only.
 ---
 
 ## ⭐ Conclusion
+<img width="1122" height="858" alt="Screenshot 2025-10-16 110333" src="https://github.com/user-attachments/assets/56969cae-9e48-4600-93a8-dc70d6b7f2ca" />
 
 DeepShield provides an effective AI-based solution to detect deepfake media in real-time. It enhances digital trust and helps combat misinformation in modern internet ecosystems.
